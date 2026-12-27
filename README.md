@@ -1,7 +1,6 @@
 - 👋 Hi, I’m @ChinNwabu97
 - 👀 I’m interested in learning how to code and work collaboratively on projects that solve real-world problems.
-- 🌱 I’m currently learning Flutter and Dart, Python and HTML
-- 💞️ I’m looking to collaborate on the Webapp being designed by WEquil School.
+- 🌱 I’m currently learning Linux CLI, and Networking and Security principles
 - 📫 How to reach me chinedunwabuisi74@gmail.com or SMS at 240-565-9107
 
 <!---
